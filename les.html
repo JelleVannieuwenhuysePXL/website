@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Oef3</title>
+  <link href="css/style.css" rel="stylesheet">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta charset="utf-8">
+</head>
+<body>
+
+  <form action="verwerk.html" method="get">
+
+    <section class="top">
+      <h1>spel-sessie wingspan</h1>
+      <img src="1.jpeg">
+    </section>
+
+  <label for="datum">Datum:</label>
+  <input type="date" id="datum" required="" name="datum">
+
+  <div class="samen">
+  <label for="start">Start:</label>
+  <input class="start" type="number" id="start" required="" name="text" min="0" max="23">
+
+  <label for="tijdsduur">Tijdsduur:</label>
+  <input class="tijdsduur" type="number" id="tijdsduur" required="" name="tijdsduur" min="1" max="12">
+    </div>
+  <label for="E-mail">E-mail:</label>
+  <input type="email" id="E-mail" required="">
+
+  <label for="complexiteit">Complexiteit:</label>
+  <input type="range" id="complexiteit" name="getal" min="1"
+         max="10" step="1" required="">
+
+  <label for="geluk">Geluk:</label>
+  <input type="range" id="Geluk" name="getal" min="1"
+         max="10" step="1" required="">
+
+  <label for="Strategie">Strategie:</label>
+  <input type="range" id="Strategie" name="getal" min="1"
+         max="10" step="1" required="">
+
+  <label for="description">Beschrijving:</label>
+  <section>
+<textarea id="description" name="beschrijving"
+          placeholder="Vul een beschrijving in" maxlength="250"
+          required="" rows="20" cols="65"></textarea>
+  </section>
+
+<div class="samen">
+  Aantal sterren:
+
+  <input type="radio" id="sterren=1" name="button" value="sterren=1">
+  <label class="label_ster" for="sterren=1">&star;</label>
+
+  <input type="radio" id="sterren=2" name="button" value="sterren=2">
+  <label class="label_ster" for="sterren=2">&star;&star;</label>
+
+  <input type="radio" id="sterren=3" name="button" value="sterren=3">
+  <label class="label_ster" for="sterren=3">&star;&star;&star;</label>
+
+  <input type="radio" id="sterren=4" name="button" value="sterren=4">
+  <label class="label_ster" for="sterren=4">&star;&star;&star;&star;</label>
+
+  <input type="radio" id="sterren=5" name="button" value="sterren=5">
+  <label class="label_ster" for="sterren=5">&star;&star;&star;&star;&star;</label>
+</div>
+
+
+  <button class="bewaar" type="submit">Bewaar</button>
+
+</form>
+
+</body>
+</html>
